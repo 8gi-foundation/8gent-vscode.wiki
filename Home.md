@@ -5,15 +5,8 @@
 | | |
 |---|---|
 | Family | **product**: Things a person installs or opens and uses. The surface the mission is judged on. |
-| Status | **maintenance**. Last substantive commit 2026-04-25; vessel client on Daemon Protocol v1.0 while the browser is on v1.3; 1 open issue. |
-| Owner | 8TO Rishi |
+| Status | **frozen** |
 | Through-lines | `tl:sovereign` Runs on the person's own machines, owns its memory, depends on no vendor; `tl:cross-platform` One daemon, many bodies; `tl:adopted` Escapes n=1 |
-| Visibility | unknown (intent: public) |
-| Licence | unknown (intent: Apache-2.0) |
-| Default branch | unknown |
-| Last push | unknown |
-| Open issues / PRs | unknown |
-| Canonical checkout | `~/8gent-vscode` |
 
 ## Why this is its own repository
 
@@ -21,12 +14,12 @@ A VS Code extension has its own marketplace packaging and the extension host as 
 
 ## Depends on
 
-- [8gent-vessel](https://github.com/8gi-foundation/8gent-vessel): WebSocket client in src/providers/vessel.ts ([wiki](https://github.com/8gi-foundation/8gent-vessel/wiki))
-- [8gent-code](https://github.com/8gi-foundation/8gent-code): protocol and conventions ([wiki](https://github.com/8gi-foundation/8gent-code/wiki))
+- `8gent-vessel` (Foundation, private), runtime: WebSocket client in src/providers/vessel.ts
+- `8gent-code` (Foundation, private), contract: protocol and conventions
 
 ## Consumed by
 
-- nothing inside the org depends on this repo
+- nothing inside the org depends on this repository
 
 ## Roadmap
 
@@ -46,4 +39,17 @@ graph LR
   style r_8gent_vscode stroke-width:3px
 ```
 
-Full map: [8GI Org Atlas](https://github.com/8gi-foundation/8gi-governance/blob/main/docs/8GI-ORG-ATLAS.md) and the [ecosystem hub wiki](https://github.com/8gi-foundation/8gi-governance/wiki). Rendered 2026-09-01.
+Solid arrows are runtime, build, deploy, contract, install or template couplings. Dashed arrows are documentation or planned links.
+
+This page is generated from the 8GI Foundation's ecosystem manifest (updated 2026-09-01). Wiki: [8gent-vscode](https://github.com/8gi-foundation/8gent-vscode/wiki).
+
+| Live on GitHub | |
+|---|---|
+| Visibility | public |
+| Licence on GitHub | Apache-2.0 |
+| Default branch | main |
+| Last push | 2026-08-20 |
+| Open issues / PRs | 1 / 0 |
+| Open epics | 0 |
+
+_Rendered 2026-09-01._
