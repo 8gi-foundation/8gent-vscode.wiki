@@ -7,4 +7,4 @@ Epics are GitHub issues labelled `epic` with a priority label. The priority name
 No open epics yet. [File one](https://github.com/8gi-foundation/8gent-vscode/issues/new?labels=epic).
 All open issues: [issues](https://github.com/8gi-foundation/8gent-vscode/issues). Open epics only: [filter](https://github.com/8gi-foundation/8gent-vscode/issues?q=is%3Aissue+is%3Aopen+label%3Aepic).
 
-_Rendered 2026-09-01._
+_Rendered 2026-09-02._

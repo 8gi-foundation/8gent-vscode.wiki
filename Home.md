@@ -52,4 +52,4 @@ This page is generated from the 8GI Foundation's ecosystem manifest (updated 202
 | Open issues / PRs | 1 / 0 |
 | Open epics | 0 |
 
-_Rendered 2026-09-01._
+_Rendered 2026-09-02._
